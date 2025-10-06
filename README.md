@@ -1,2 +1,2 @@
-# az400-resources
-Auto-generated for local rebuild.
+# AZ-400 DevOps
+CI/CD, YAML Pipelines, GitHub Actions.
